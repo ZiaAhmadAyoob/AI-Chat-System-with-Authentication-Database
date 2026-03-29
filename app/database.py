@@ -5,9 +5,9 @@ from dotenv import load_dotenv
 import pymysql
 
 conn = pymysql.connect(
-    host="localhost",
-    user="root",
-    password="admin"
+    host="--",
+    user="--",
+    password="--"
 )
 
 cursor = conn.cursor()
